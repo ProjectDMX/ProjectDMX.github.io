@@ -133,11 +133,11 @@ samp {
 
 .home-release-card {
   display: grid;
-  grid-template-columns: minmax(260px, 0.95fr) minmax(0, 1fr);
+  grid-template-columns: 34% minmax(0, 1fr);
   align-items: center;
   gap: 1.5rem;
   padding: 1.25rem;
-  margin: 0.25rem 0 2rem;
+  margin: 0 0 1rem;
   color: var(--global-text-color);
   background: var(--global-card-bg-color);
   border: 1px solid var(--global-divider-color);
@@ -177,8 +177,23 @@ samp {
 .home-release-card__logo img {
   display: block;
   width: 100%;
-  max-width: 18rem;
+  max-height: 7rem;
+  object-fit: contain;
   height: auto;
+}
+
+.home-release-card__logo--bigrabbit {
+  background: transparent;
+  padding: 0;
+}
+
+.home-release-card__logo .bigrabbit-dark,
+html[data-theme="dark"] .home-release-card__logo .bigrabbit-light {
+  display: none;
+}
+
+html[data-theme="dark"] .home-release-card__logo .bigrabbit-dark {
+  display: block;
 }
 
 .home-release-card__copy {
@@ -194,9 +209,25 @@ samp {
   line-height: 1.2;
 }
 
-.home-release-card__cta {
-  color: var(--global-theme-color);
+.news .table {
+  color: var(--global-text-color);
+}
+
+.home-release-card__cta,
+.news .table a {
+  color: #ad382d;
   font-weight: 600;
+}
+
+html[data-theme="dark"] .home-release-card__cta,
+html[data-theme="dark"] .news .table a {
+  color: var(--global-theme-color);
+}
+
+.home-release-card:hover .home-release-card__cta,
+.home-release-card:focus-visible .home-release-card__cta {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 @media (max-width: 680px) {
@@ -211,7 +242,13 @@ samp {
   }
 
   .home-release-card__logo img {
+    max-width: 12rem;
+    max-height: 5rem;
+  }
+
+  .home-release-card__logo--bigrabbit img {
     max-width: 17rem;
+    max-height: none;
   }
 }
 
@@ -224,6 +261,17 @@ samp {
   .home-release-card:focus-visible {
     transform: none;
   }
+}
+
+.publications h2.bibliography {
+  color: var(--global-text-color-light);
+  font-size: 1.35rem;
+  text-align: left;
+}
+
+.publications ol.bibliography li .links a.btn {
+  font-size: 0.875rem;
+  text-transform: none;
 }
 
 .publications ol.bibliography li {

@@ -21,13 +21,34 @@ latest_posts:
 ---
 
 ## Vision
-Our vision is to make frontier AI systems observable, steerable, and scientifically legible while they run at production speed. 
 
-Today's large language models are increasingly deployed as opaque, high-throughput systems: they generate, retrieve, plan, refuse, hallucinate, and adapt in real time, but their internal computation is often hidden from researchers once models leave offline analysis settings. 
+We build systems that let researchers inspect and steer language models as they run. Our work spans efficient local inference, real-time quality monitoring, and safeguards for LLM agents.
 
-DMXLab aims to close this gap by building the systems frameworks, measurement science, and downstream applications needed to inspect deep models during execution.
+## Open Source Projects
 
-## Open Source Releases
+<a class="home-release-card" href="https://github.com/ProjectDMX/BigRabbit" aria-label="Explore BigRabbit on GitHub">
+  <span class="home-release-card__logo home-release-card__logo--bigrabbit">
+    <img
+      class="bigrabbit-light"
+      src="{{ '/assets/img/bigrabbit-title-light.png' | relative_url }}"
+      alt=""
+      width="1380"
+      height="492"
+    >
+    <img
+      class="bigrabbit-dark"
+      src="{{ '/assets/img/bigrabbit-title-dark.png' | relative_url }}"
+      alt=""
+      width="1380"
+      height="492"
+    >
+  </span>
+  <span class="home-release-card__copy">
+    <strong>BigRabbit</strong>
+    <span>BigRabbit runs mixture-of-experts models locally even when they exceed GPU memory. With SafeServe, a flagged tool call can wait for your approval while other agents keep running.</span>
+    <span class="home-release-card__cta">Explore BigRabbit on GitHub</span>
+  </span>
+</a>
 
 <a class="home-release-card" href="https://github.com/ProjectDMX/DMI" aria-label="Explore DMI on GitHub">
   <span class="home-release-card__logo">
@@ -40,8 +61,8 @@ DMXLab aims to close this gap by building the systems frameworks, measurement sc
     >
   </span>
   <span class="home-release-card__copy">
-    <strong>DMI</strong>
-    <span>A decoupled, asynchronous observation system for high-speed LLM inference.</span>
-    <span class="home-release-card__cta">Explore DMI on GitHub <span aria-hidden="true">→</span></span>
+    <strong>Deep Model Inspector</strong>
+    <span>DMI streams internal model states to monitoring tools during inference. Researchers can inspect how activations change across layers and tokens in real time.</span>
+    <span class="home-release-card__cta">Explore DMI on GitHub</span>
   </span>
 </a>
