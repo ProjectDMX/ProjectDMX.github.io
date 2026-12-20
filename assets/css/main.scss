@@ -150,8 +150,8 @@ samp {
     transform 0.15s ease;
 }
 
-.home-release-card:hover,
-.home-release-card:focus-visible {
+a.home-release-card:hover,
+a.home-release-card:focus-visible {
   color: var(--global-text-color);
   border-color: var(--global-theme-color);
   box-shadow: 0 0.5rem 1.5rem rgba(8, 24, 56, 0.12);
@@ -185,6 +185,16 @@ samp {
 .home-release-card__logo--bigrabbit {
   background: transparent;
   padding: 0;
+}
+
+#bigrabbit {
+  scroll-margin-top: 6rem;
+}
+
+.home-release-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
 }
 
 .home-release-card__logo .bigrabbit-dark,
@@ -224,8 +234,10 @@ html[data-theme="dark"] .news .table a {
   color: var(--global-theme-color);
 }
 
-.home-release-card:hover .home-release-card__cta,
-.home-release-card:focus-visible .home-release-card__cta {
+a.home-release-card:hover .home-release-card__cta,
+a.home-release-card:focus-visible .home-release-card__cta,
+a.home-release-card__cta:hover,
+a.home-release-card__cta:focus-visible {
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
@@ -257,8 +269,8 @@ html[data-theme="dark"] .news .table a {
     transition: none;
   }
 
-  .home-release-card:hover,
-  .home-release-card:focus-visible {
+  a.home-release-card:hover,
+  a.home-release-card:focus-visible {
     transform: none;
   }
 }

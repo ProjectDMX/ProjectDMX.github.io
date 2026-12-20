@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our [BigRabbit paper](https://arxiv.org/abs/2612.22935) shows how dynamic batching lets multiple agents share a single consumer GPU. [Code](https://github.com/ProjectDMX/BigRabbit)
+Our [BigRabbit paper](https://arxiv.org/abs/2612.22935) shows how to balance request concurrency and expert caching for efficient local MoE inference. [Code](https://github.com/ProjectDMX/BigRabbit)

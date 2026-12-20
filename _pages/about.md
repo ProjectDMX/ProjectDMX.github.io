@@ -26,29 +26,32 @@ We build systems that let researchers inspect and steer language models as they 
 
 ## Open Source Projects
 
-<a class="home-release-card" href="https://github.com/ProjectDMX/BigRabbit" aria-label="Explore BigRabbit on GitHub">
+<div class="home-release-card" id="bigrabbit">
   <span class="home-release-card__logo home-release-card__logo--bigrabbit">
     <img
       class="bigrabbit-light"
       src="{{ '/assets/img/bigrabbit-title-light.png' | relative_url }}"
-      alt=""
+      alt="White-Box Serving for Local AI"
       width="1380"
       height="492"
     >
     <img
       class="bigrabbit-dark"
       src="{{ '/assets/img/bigrabbit-title-dark.png' | relative_url }}"
-      alt=""
+      alt="White-Box Serving for Local AI"
       width="1380"
       height="492"
     >
   </span>
   <span class="home-release-card__copy">
     <strong>BigRabbit</strong>
-    <span>BigRabbit runs mixture-of-experts models locally even when they exceed GPU memory. With SafeServe, a flagged tool call can wait for your approval while other agents keep running.</span>
-    <span class="home-release-card__cta">Explore BigRabbit on GitHub</span>
+    <span>BigRabbit is a white-box serving engine for local AI. It gives you real-time access to model internals so you can monitor and steer inference on your own hardware.</span>
+    <span class="home-release-card__links">
+      <a class="home-release-card__cta" href="https://arxiv.org/abs/2612.22935">Technical report</a>
+      <a class="home-release-card__cta" href="https://github.com/ProjectDMX/BigRabbit">GitHub</a>
+    </span>
   </span>
-</a>
+</div>
 
 <a class="home-release-card" href="https://github.com/ProjectDMX/DMI" aria-label="Explore DMI on GitHub">
   <span class="home-release-card__logo">
